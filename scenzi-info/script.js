@@ -2,7 +2,7 @@
 const WHATSAPP = "5491134947669";
 
 // Reemplazá scenzi por el usuario real de Instagram cuando lo confirmes.
-const INSTAGRAM = "https://www.instagram.com/scenzi/";
+const INSTAGRAM = "https://www.instagram.com/scenzi.ar/";
 
 // =====================================
 // CATÁLOGO SCENZI - 38 MODELOS
