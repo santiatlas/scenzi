@@ -1,9 +1,13 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SCENZI | SCENZILLOS Y ELEGANTES</title>
+    <meta name="theme-color" content="#08090b">
+
+    <title>SCENZI | Relojes y elegancia</title>
+    <meta name="description" content="Descubrí la colección de relojes SCENZI. Elegancia, estilo y personalidad.">
 
     <link rel="stylesheet" href="style.css">
 
@@ -12,12 +16,10 @@
 
 <body>
 
-    <!-- FRASE SUPERIOR CAMBIANTE -->
     <p class="scenzi-frase" id="fraseScenzi">
         ELEGANCIA EN CADA SEGUNDO
     </p>
 
-    <!-- MENÚ -->
     <header class="navbar">
         <a href="#inicio" class="logo">SCENZI<span>.</span></a>
 
@@ -25,13 +27,14 @@
             <a href="#inicio">INICIO</a>
             <a href="#catalogo">COLECCIÓN</a>
             <a href="#nosotros">NOSOTROS</a>
+            <a href="#instagram">INSTAGRAM</a>
             <a href="#contacto">CONTACTO</a>
         </nav>
 
         <a href="#catalogo" class="nav-button">EXPLORAR ↗</a>
     </header>
 
-    <!-- FRANJA SCENZI EN MOVIMIENTO -->
+    <!-- SLOGAN EN MOVIMIENTO -->
     <div class="scenzi-marquee">
         <div class="scenzi-marquee-track">
             <span>SCENZI • ELEGANCIA • ESTILO • PRECISIÓN •</span>
@@ -48,13 +51,10 @@
 
     <main>
 
-        <!-- INICIO -->
+        <!-- PORTADA -->
         <section id="inicio" class="hero">
             <div class="hero-content">
-
-                <span class="eyebrow">
-                    BIENVENIDO A NUESTRA PÁGINA OFICIAL / 2026
-                </span>
+                <span class="eyebrow">BIENVENIDO A NUESTRA PÁGINA OFICIAL / 2026</span>
 
                 <h1>
                     SCENZILLO<br>
@@ -66,56 +66,112 @@
                 <a href="#catalogo" class="main-button">
                     DESCUBRIR COLECCIÓN ↗
                 </a>
-
             </div>
 
             <div class="hero-decoration">TEMPO</div>
-
-            <div class="hero-bottom">
-                IT'S TIME TO FORGE YOUR STYLE
-            </div>
-
-            <!-- SELLO SCENZI -->
-            <div class="scenzi-sello">
-                SCENZI
-            </div>
+            <div class="hero-bottom">IT'S TIME TO FORGE YOUR STYLE</div>
+            <div class="scenzi-sello">SCENZI</div>
         </section>
 
         <div class="scenzi-separador"></div>
 
-        <!-- COLECCIÓN -->
+        <!-- CATÁLOGO -->
         <section id="catalogo" class="catalog">
-
             <div class="section-heading">
                 <div>
-                    <span class="eyebrow">MÁS INFORMACIÓN</span>
+                    <span class="eyebrow">NUESTROS MODELOS</span>
                     <h2>NUESTRA COLECCIÓN<span>.</span></h2>
                 </div>
-
                 <p>Diseño. Precisión. Personalidad.</p>
             </div>
 
-            <div id="productos" class="productos"></div>
+            <div class="catalogo-controles">
+                <input
+                    type="search"
+                    id="buscadorProductos"
+                    placeholder="Buscar un reloj..."
+                    aria-label="Buscar relojes"
+                >
 
+                <select id="filtroCategoria" aria-label="Filtrar por categoría">
+                    <option value="todos">Todos los relojes</option>
+                    <option value="clasico">Clásicos</option>
+                    <option value="elegante">Elegantes</option>
+                    <option value="deportivo">Deportivos</option>
+                    <option value="sumergible">Sumergibles</option>
+                    <option value="digital">Digitales</option>
+                    <option value="marca">Marcas</option>
+                </select>
+            </div>
+
+            <div id="productos" class="productos"></div>
         </section>
 
         <div class="scenzi-separador"></div>
 
         <!-- NOSOTROS -->
         <section id="nosotros" class="about">
-
-            <span class="eyebrow">INFO</span>
+            <span class="eyebrow">SOBRE SCENZI</span>
 
             <h2>
                 ¿QUÉ ESPERAS<br>
-                PARA RENOVAR TU ESTILO<span>.</span>
+                PARA RENOVAR TU ESTILO<span>.
             </h2>
 
             <p>
                 En SCENZI creemos que cada detalle importa.
-                Descubrí relojes que acompañan tu identidad y
-                definen tu manera de ver el tiempo.
+                Descubrí relojes que acompañan tu identidad
+                y definen tu manera de ver el tiempo.
             </p>
+        </section>
+
+        <div class="scenzi-separador"></div>
+
+        <!-- INSTAGRAM SCENZI -->
+        <section id="instagram" class="scenzi-instagram-section">
+
+            <div class="instagram-contenido">
+
+                <span class="eyebrow">NUESTRA COMUNIDAD</span>
+
+                <div class="instagram-icono-grande">
+                    <svg viewBox="0 0 24 24" width="58" height="58"
+                         fill="none" stroke="currentColor"
+                         stroke-width="1.3">
+                        <rect x="3" y="3" width="18" height="18" rx="5"/>
+                        <circle cx="12" cy="12" r="4"/>
+                        <circle cx="18" cy="6" r="1" fill="currentColor"/>
+                    </svg>
+                </div>
+
+                <h2>
+                    SEGUINOS EN<br>
+                    <span>INSTAGRAM.</span>
+                </h2>
+
+                <p>
+                    Descubrí nuestros nuevos modelos, novedades,
+                    ofertas especiales y mucho más.
+                </p>
+
+                <div class="instagram-usuario">
+                    @SCENZI
+                </div>
+
+                <a
+                    href="https://www.instagram.com/"
+                    class="instagram-boton"
+                    target="_blank"
+                    rel="noopener"
+                >
+                    VISITAR INSTAGRAM ↗
+                </a>
+
+                <span class="instagram-pie">
+                    SCENZI · ELEGANCIA EN CADA SEGUNDO
+                </span>
+
+            </div>
 
         </section>
 
@@ -123,55 +179,97 @@
 
         <!-- CONTACTO -->
         <section id="contacto" class="contact">
-
-            <span class="eyebrow">GET IN TOUCH</span>
+            <span class="eyebrow">CONTACTANOS</span>
 
             <h2>
                 YOUR TIME<br>
                 STARTS NOW<span>.</span>
             </h2>
 
-            <a href="#" id="contact-whatsapp" class="main-button">
+            <a
+                href="#"
+                id="contact-whatsapp"
+                class="main-button"
+                target="_blank"
+                rel="noopener"
+            >
                 CONTACTAR POR WHATSAPP ↗
             </a>
 
             <p>Hurlingham · Buenos Aires · Argentina</p>
-
         </section>
 
     </main>
 
     <!-- PIE DE PÁGINA -->
     <footer>
-
-        <a href="#inicio" class="logo">
-            SCENZI<span>.</span>
-        </a>
+        <a href="#inicio" class="logo">SCENZI<span>.</span></a>
 
         <p>IT'S TIME TO FORGE YOUR STYLE</p>
 
-        <a
-            href="https://www.instagram.com/"
-            class="scenzi-instagram"
-            target="_blank"
-            rel="noopener"
-        >
+        <a href="https://www.instagram.com/"
+           class="scenzi-instagram"
+           target="_blank"
+           rel="noopener">
             INSTAGRAM ↗
         </a>
 
         <small>© 2026 SCENZI. ALL RIGHTS RESERVED.</small>
-
     </footer>
 
-    <!-- LUZ DORADA DEL CURSOR -->
     <div id="scenzi-luz"></div>
 
-    <!-- BOTÓN VOLVER ARRIBA -->
     <button id="volverArriba" aria-label="Volver al inicio">
         ↑
     </button>
 
-    <script src="script.js?v=20261205"></script>
+    <!-- SCENZI AI -->
+    <button id="scenziAiLauncher" type="button" aria-label="Abrir asistente SCENZI AI">
+        ✦ SCENZI AI
+    </button>
+
+    <section id="scenziAiPanel" aria-label="Asistente SCENZI AI" aria-hidden="true">
+
+        <div class="ai-header">
+            <div>
+                <strong>SCENZI AI</strong>
+                <span>Tu asesor personal de relojes</span>
+            </div>
+
+            <button id="scenziAiClose" type="button" aria-label="Cerrar chat">
+                ×
+            </button>
+        </div>
+
+        <div id="scenziAiMessages" aria-live="polite">
+            <div class="ai-message ai-bot">
+                ¡Hola! Soy SCENZI AI. ✦<br>
+                Estoy acá para ayudarte a encontrar tu próximo reloj.
+                ¿Qué estilo estás buscando y cuánto querés gastar?
+            </div>
+        </div>
+
+        <div class="ai-quick-prompts">
+            <button type="button" data-prompt="Busco un reloj elegante de hasta $30.000">Elegante</button>
+            <button type="button" data-prompt="Quiero un reloj deportivo">Deportivo</button>
+            <button type="button" data-prompt="Busco un reloj digital">Digital</button>
+            <button type="button" data-prompt="Quiero ver relojes para regalar">Para regalar</button>
+        </div>
+
+        <form id="scenziAiForm">
+            <input
+                type="text"
+                id="scenziAiInput"
+                placeholder="Escribí qué reloj buscás..."
+                autocomplete="off"
+                required
+            >
+            <button type="submit">➤</button>
+        </form>
+
+    </section>
+
+    <script src="script.js?v=20261217"></script>
 
 </body>
 </html>
