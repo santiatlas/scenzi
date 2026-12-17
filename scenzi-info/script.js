@@ -1,9 +1,11 @@
 
 const WHATSAPP = "5491134947669";
-const INSTAGRAM = "https://www.instagram.com/";
+
+// Reemplazá scenzi por el usuario real de Instagram cuando lo confirmes.
+const INSTAGRAM = "https://www.instagram.com/scenzi/";
 
 // =====================================
-// CATÁLOGO SCENZI
+// CATÁLOGO SCENZI - 38 MODELOS
 // =====================================
 
 const productos = [
@@ -39,31 +41,22 @@ const productos = [
     {nombre:"ROLEX OYSTER A01", precio:109999, categoria:"marca", imagen:"https://d22fxaf9t8d39k.cloudfront.net/6eb483bfa8561c4d9d8bbfa2f2491207a5704810397c2bd9118f7fedad0592ac403882.jpg"},
     {nombre:"ROLEX I AA+", precio:99999, categoria:"marca", imagen:"https://d22fxaf9t8d39k.cloudfront.net/d1968e2f6c1a77cdc655dc052035c9584693ecc3a909bc96b4f0be05c1c84797403882.jpg"},
 
-    // =====================================
-    // 12 MODELOS NUEVOS DE CHS RELOJES
-    // =====================================
-
     {nombre:"CASIO MTP-1302 H", precio:49999, categoria:"clasico", imagen:"https://d22fxaf9t8d39k.cloudfront.net/29aea2e0aba3cbcc65483b2387269fb4e293f85881fdd1cb44216640c4c54981403882.png"},
     {nombre:"CASIO MTP-1370 II H", precio:49999, categoria:"clasico", imagen:"https://d22fxaf9t8d39k.cloudfront.net/119ad93040c35230c2a84f856ba5339068e890e0f8cc0df18c161047eecc8068403882.png"},
     {nombre:"CASIO F91-W H", precio:39999, categoria:"digital", imagen:"https://d22fxaf9t8d39k.cloudfront.net/880932b62557231051abe4d51a4e10f00ceb81eec94715c13081bb4ed88adee1403882.jpg"},
-
     {nombre:"LÍNEA DEPORTIVA 0035 H", precio:29999, categoria:"digital", imagen:"https://d22fxaf9t8d39k.cloudfront.net/cebf5409261d252e4815cd1a80abf97e9015b8acdfc0341bdb04f85f27d2f0bf403882.png"},
     {nombre:"LÍNEA DEPORTIVA 0034 H", precio:29999, categoria:"digital", imagen:"https://d22fxaf9t8d39k.cloudfront.net/77f6afcf9afc61700c6860876ec79ac3aa4f00bc123969ba32c34f4b0654718b403882.png"},
-
     {nombre:"LÍNEA DEPORTIVA SUMERGIBLE 0012", precio:44999, categoria:"sumergible", imagen:"https://d22fxaf9t8d39k.cloudfront.net/cd9f68059fc0474d9f750b9af9b0604100790e26513a7527c6d2a97554989081403882.jpg"},
     {nombre:"TOMI SUMERGIBLE 003", precio:39999, categoria:"sumergible", imagen:"https://d22fxaf9t8d39k.cloudfront.net/a6c27b8798f35d3ea0da8ecbba866f5a37a792a151b7cbe8488a16409b3cc04c403882.jpg"},
-
     {nombre:"CASIO MTP-VC01 H", precio:39999, categoria:"clasico", imagen:"https://d22fxaf9t8d39k.cloudfront.net/6695cd1fef69d9e619484de38cedb462db1f788661a8c17d872b866acbd818e6403882.jpg"},
     {nombre:"LÍNEA VINTAGE 0023", precio:29999, categoria:"digital", imagen:"https://d22fxaf9t8d39k.cloudfront.net/880932b62557231051abe4d51a4e10f00ceb81eec94715c13081bb4ed88adee1403882.jpg"},
-
     {nombre:"LÍNEA BASIC 0114 H", precio:29999, categoria:"clasico", imagen:"https://d22fxaf9t8d39k.cloudfront.net/6695cd1fef69d9e619484de38cedb462db1f788661a8c17d872b866acbd818e6403882.jpg"},
     {nombre:"LÍNEA BASIC 0112 H", precio:29999, categoria:"clasico", imagen:"https://d22fxaf9t8d39k.cloudfront.net/75e3058089813d4df694f80ea882eac4ce6a6a1a54c7d762cec9af7b716b842e403882.jpg"},
-
     {nombre:"ROLEX DAYJUST AA+ CUERO", precio:49999, categoria:"marca", imagen:"https://d22fxaf9t8d39k.cloudfront.net/d1968e2f6c1a77cdc655dc052035c9584693ecc3a909bc96b4f0be05c1c84797403882.jpg"}
 ];
 
 // =====================================
-// OFERTAS NAVIDEÑAS
+// DESCUENTOS
 // =====================================
 
 const descuentos = {
@@ -71,7 +64,6 @@ const descuentos = {
     "LÍNEA BASIC 0116": 10,
     "LÍNEA BASIC 0115": 10,
     "LÍNEA BASIC 0059 H": 10,
-
     "CASIO MTP-B145": 5,
     "CASIO AQ-230": 5,
     "TOMI DAY-DATE": 5,
@@ -90,14 +82,11 @@ function descuentoProducto(producto) {
 }
 
 function precio(valor) {
-    return valor > 0
-        ? "$" + valor.toLocaleString("es-AR")
-        : "CONSULTAR PRECIO";
+    return valor > 0 ? "$" + valor.toLocaleString("es-AR") : "CONSULTAR PRECIO";
 }
 
 function precioOferta(producto) {
-    const porcentaje = descuentoProducto(producto);
-    return Math.round(producto.precio * (1 - porcentaje / 100));
+    return Math.round(producto.precio * (1 - descuentoProducto(producto) / 100));
 }
 
 function esOfertaNavidena(producto) {
@@ -109,29 +98,25 @@ function consultar(reloj) {
     const valorFinal = precioOferta(reloj);
 
     const mensaje = porcentaje > 0
-        ? `Hola me interesaba el modelo ${reloj.nombre}, queria saber su valor con el ${porcentaje}% OFF: ${precio(valorFinal)} y si esta disponible`
-        : `Hola me interesaba el modelo ${reloj.nombre}, queria saber su valor de ${precio(reloj.precio)} y si esta disponible`;
+        ? `Hola, me interesaba el modelo ${reloj.nombre}. Quería saber su valor con el ${porcentaje}% OFF: ${precio(valorFinal)} y si está disponible.`
+        : `Hola, me interesaba el modelo ${reloj.nombre}. Quería saber su valor de ${precio(reloj.precio)} y si está disponible.`;
 
     return `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(mensaje)}`;
 }
 
 // =====================================
-// ELEMENTOS DEL CATÁLOGO
+// CATÁLOGO
 // =====================================
 
 const contenedor = document.getElementById("productos");
 const buscador = document.getElementById("buscadorProductos");
 const filtro = document.getElementById("filtroCategoria");
 
-// =====================================
-// MOSTRAR PRODUCTOS
-// =====================================
-
 function renderProductos() {
-    if (!contenedor || !buscador || !filtro) return;
+    if (!contenedor) return;
 
-    const busqueda = buscador.value.toLowerCase().trim();
-    const categoria = filtro.value;
+    const busqueda = buscador ? buscador.value.toLowerCase().trim() : "";
+    const categoria = filtro ? filtro.value : "todos";
 
     const lista = productos.filter(p => {
         const coincideNombre = p.nombre.toLowerCase().includes(busqueda);
@@ -147,7 +132,6 @@ function renderProductos() {
 
         const foto = document.createElement("div");
         foto.className = "producto-foto";
-        foto.style.position = "relative";
 
         const img = document.createElement("img");
         img.src = p.imagen;
@@ -155,8 +139,9 @@ function renderProductos() {
         img.loading = "lazy";
 
         img.onerror = () => {
+            img.alt = "Imagen no disponible";
+            img.style.display = "none";
             foto.classList.add("imagen-error");
-            img.remove();
 
             const aviso = document.createElement("span");
             aviso.textContent = "IMAGEN NO DISPONIBLE";
@@ -169,24 +154,10 @@ function renderProductos() {
 
         if (porcentaje > 0) {
             const sello = document.createElement("span");
-
+            sello.className = "producto-descuento";
             sello.textContent = esOfertaNavidena(p)
                 ? `🎄 OFERTA NAVIDEÑA · ${porcentaje}% OFF`
                 : `${porcentaje}% OFF`;
-
-            sello.style.position = "absolute";
-            sello.style.top = "12px";
-            sello.style.left = "12px";
-            sello.style.zIndex = "2";
-            sello.style.padding = "8px 11px";
-            sello.style.borderRadius = "4px";
-            sello.style.background = esOfertaNavidena(p) ? "#9b2020" : "#c6a66b";
-            sello.style.color = "#ffffff";
-            sello.style.fontSize = "10px";
-            sello.style.fontWeight = "800";
-            sello.style.letterSpacing = "0.4px";
-            sello.style.boxShadow = "0 3px 12px #0008";
-
             foto.append(sello);
         }
 
@@ -201,20 +172,14 @@ function renderProductos() {
         valor.className = "precio";
 
         if (porcentaje > 0) {
-            const precioAnterior = document.createElement("p");
-            precioAnterior.textContent = precio(p.precio);
-            precioAnterior.style.textDecoration = "line-through";
-            precioAnterior.style.opacity = "0.55";
-            precioAnterior.style.fontSize = "14px";
-            precioAnterior.style.marginBottom = "3px";
+            const anterior = document.createElement("span");
+            anterior.className = "precio-anterior";
+            anterior.textContent = precio(p.precio);
 
             valor.textContent = precio(precioOferta(p));
-            valor.style.color = "#c6a66b";
-            valor.style.fontWeight = "800";
-            valor.style.fontSize = "21px";
-            valor.style.marginTop = "0";
+            valor.classList.add("precio-oferta");
 
-            tarjeta.append(foto, categoriaTexto, nombre, precioAnterior, valor);
+            tarjeta.append(foto, categoriaTexto, nombre, anterior, valor);
         } else {
             valor.textContent = precio(p.precio);
             tarjeta.append(foto, categoriaTexto, nombre, valor);
@@ -249,20 +214,18 @@ if (filtro) filtro.addEventListener("change", renderProductos);
 const contacto = document.getElementById("contact-whatsapp");
 
 if (contacto) {
-    contacto.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent("Hola SCENZI, quisiera recibir información sobre los relojes disponibles y sus ofertas navideñas.")}`;
+    contacto.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent("Hola SCENZI, quisiera recibir información sobre los relojes disponibles y sus ofertas.")}`;
 }
 
 // =====================================
-// INSTAGRAM
+// INSTAGRAM - TODOS LOS ENLACES
 // =====================================
 
-const instagram = document.querySelector(".scenzi-instagram");
-
-if (instagram) {
-    instagram.href = INSTAGRAM;
-    instagram.target = "_blank";
-    instagram.rel = "noopener";
-}
+document.querySelectorAll(".scenzi-instagram, .instagram-boton").forEach(enlace => {
+    enlace.href = INSTAGRAM;
+    enlace.target = "_blank";
+    enlace.rel = "noopener noreferrer";
+});
 
 // =====================================
 // RELOJ DIGITAL
@@ -270,10 +233,7 @@ if (instagram) {
 
 function actualizarHora() {
     const reloj = document.getElementById("relojDigital");
-
-    if (reloj) {
-        reloj.textContent = new Date().toLocaleTimeString("es-AR");
-    }
+    if (reloj) reloj.textContent = new Date().toLocaleTimeString("es-AR");
 }
 
 actualizarHora();
@@ -304,7 +264,7 @@ if (volver) {
     });
 
     volver.addEventListener("click", () => {
-        window.scrollTo({top: 0, behavior: "smooth"});
+        window.scrollTo({ top: 0, behavior: "smooth" });
     });
 }
 
@@ -322,17 +282,15 @@ const frases = [
 let indiceFrase = 0;
 
 setInterval(() => {
-    indiceFrase = (indiceFrase + 1) % frases.length;
-
     const frase = document.getElementById("fraseScenzi");
+    if (!frase) return;
 
-    if (frase) {
-        frase.textContent = frases[indiceFrase];
-    }
-}, 4000);
+    indiceFrase = (indiceFrase + 1) % frases.length;
+    frase.textContent = frases[indiceFrase];
+}, 6000);
 
 // =====================================
-// SCENZI AI - ASISTENTE
+// SCENZI AI - ASESOR DE RELOJES
 // =====================================
 
 const launcher = document.getElementById("scenziAiLauncher");
@@ -343,16 +301,14 @@ const entrada = document.getElementById("scenziAiInput");
 const mensajes = document.getElementById("scenziAiMessages");
 
 function abrirChat() {
-    if (!panel || !entrada) return;
-
+    if (!panel) return;
     panel.classList.add("open");
     panel.setAttribute("aria-hidden", "false");
-    entrada.focus();
+    if (entrada) entrada.focus();
 }
 
 function cerrarChat() {
     if (!panel) return;
-
     panel.classList.remove("open");
     panel.setAttribute("aria-hidden", "true");
 }
@@ -360,7 +316,7 @@ function cerrarChat() {
 if (launcher) launcher.addEventListener("click", abrirChat);
 if (cerrar) cerrar.addEventListener("click", cerrarChat);
 
-function mensajeChat(texto, tipo) {
+function mensajeChat(texto, tipo = "ai-bot") {
     if (!mensajes) return;
 
     const burbuja = document.createElement("div");
@@ -371,94 +327,140 @@ function mensajeChat(texto, tipo) {
     mensajes.scrollTop = mensajes.scrollHeight;
 }
 
-function responderAI(texto) {
-    const consulta = texto.toLowerCase();
+function detectarCategoria(texto) {
+    const t = texto.toLowerCase();
 
-    let sugeridos = productos.filter(p => {
-        if (
-            consulta.includes("elegante") ||
-            consulta.includes("clásico") ||
-            consulta.includes("clasico")
-        ) {
-            return ["elegante", "clasico"].includes(p.categoria);
-        }
+    if (/sumergible|agua|natación|nadar/.test(t)) return "sumergible";
+    if (/deportivo|sport|g-shock/.test(t)) return "deportivo";
+    if (/digital|led|pantalla/.test(t)) return "digital";
+    if (/elegante|formal|vestir/.test(t)) return "elegante";
+    if (/clásico|clasico|casual/.test(t)) return "clasico";
+    if (/rolex|cartier|tag heuer|marca|lujo/.test(t)) return "marca";
 
-        if (consulta.includes("deportivo") || consulta.includes("g-shock")) {
-            return p.categoria === "deportivo";
-        }
+    return null;
+}
 
-        if (consulta.includes("digital") || consulta.includes("led")) {
-            return p.categoria === "digital";
-        }
+function detectarPresupuesto(texto) {
+    const t = texto.toLowerCase();
 
-        if (consulta.includes("sumergible") || consulta.includes("agua")) {
-            return p.categoria === "sumergible";
-        }
+    const miles = t.match(/(?:hasta|menos de|máximo|maximo|presupuesto de?)\s*\$?\s*(\d{1,3}(?:[.,]\d{3})+|\d+)/);
 
-        if (
-            consulta.includes("marca") ||
-            consulta.includes("rolex") ||
-            consulta.includes("cartier") ||
-            consulta.includes("tag")
-        ) {
-            return p.categoria === "marca";
-        }
+    if (miles) {
+        let cantidad = Number(miles[1].replace(/[.,]/g, ""));
+        if (cantidad < 1000) cantidad *= 1000;
+        return cantidad;
+    }
 
-        if (consulta.includes("oferta") || consulta.includes("descuento") || consulta.includes("navidad")) {
-            return descuentoProducto(p) > 0;
-        }
+    const monto = t.match(/\$\s*(\d{1,3}(?:[.,]\d{3})+|\d+)/);
 
-        return true;
-    }).slice(0, 3);
+    if (monto) {
+        let cantidad = Number(monto[1].replace(/[.,]/g, ""));
+        if (cantidad < 1000) cantidad *= 1000;
+        return cantidad;
+    }
 
-    if (!sugeridos.length) {
+    return null;
+}
+
+function recomendarProductos(texto) {
+    const categoria = detectarCategoria(texto);
+    const presupuesto = detectarPresupuesto(texto);
+    const t = texto.toLowerCase();
+
+    let lista = productos.filter(p => {
+        const coincideCategoria = !categoria ||
+            p.categoria === categoria ||
+            (categoria === "elegante" && p.categoria === "clasico");
+
+        const coincidePrecio = !presupuesto ||
+            precioOferta(p) <= presupuesto;
+
+        const coincideOferta = !/oferta|descuento|promoción|promocion/.test(t) ||
+            descuentoProducto(p) > 0;
+
+        return coincideCategoria && coincidePrecio && coincideOferta;
+    });
+
+    return lista.slice(0, 3);
+}
+
+function mostrarRecomendaciones(lista) {
+    if (!mensajes) return;
+
+    if (lista.length === 0) {
         mensajeChat(
-            "No encontré modelos para esa búsqueda. Podés consultar directamente por WhatsApp.",
+            "No encontré un modelo que coincida con esos requisitos. Podés ampliar tu presupuesto o consultar por WhatsApp para que te ayudemos.",
             "ai-bot"
         );
         return;
     }
 
-    mensajeChat("¡Te recomiendo mirar estos modelos! 🎄", "ai-bot");
+    mensajeChat("¡Encontré estos modelos para vos! ✦", "ai-bot");
 
-    sugeridos.forEach(p => {
+    lista.forEach(p => {
         const tarjeta = document.createElement("div");
         tarjeta.className = "ai-product";
 
         const nombre = document.createElement("strong");
         nombre.textContent = p.nombre;
 
+        const valor = document.createElement("span");
         const porcentaje = descuentoProducto(p);
-
-        if (porcentaje > 0) {
-            const anterior = document.createElement("span");
-            anterior.textContent = precio(p.precio);
-            anterior.style.textDecoration = "line-through";
-            anterior.style.opacity = "0.6";
-
-            const valor = document.createElement("strong");
-            valor.textContent = `${precio(precioOferta(p))} · ${porcentaje}% OFF`;
-            valor.style.color = "#c6a66b";
-
-            tarjeta.append(nombre, anterior, valor);
-        } else {
-            const valor = document.createElement("span");
-            valor.textContent = precio(p.precio);
-
-            tarjeta.append(nombre, valor);
-        }
+        valor.textContent = porcentaje > 0
+            ? `${precio(precioOferta(p))} · ${porcentaje}% OFF`
+            : precio(p.precio);
 
         const link = document.createElement("a");
         link.href = consultar(p);
         link.target = "_blank";
         link.rel = "noopener";
-        link.textContent = "CONSULTAR POR WHATSAPP ↗";
+        link.textContent = "CONSULTAR ESTE RELOJ ↗";
 
-        tarjeta.append(link);
+        tarjeta.append(nombre, valor, link);
         mensajes.append(tarjeta);
     });
 
     mensajes.scrollTop = mensajes.scrollHeight;
+}
+
+function responderAI(texto) {
+    const t = texto.toLowerCase();
+
+    if (/hola|buenas|buen día|buen dia/.test(t)) {
+        mensajeChat(
+            "¡Hola! Bienvenido a SCENZI. ✦ ¿Buscás un reloj elegante, deportivo, digital o sumergible?",
+            "ai-bot"
+        );
+        return;
+    }
+
+    if (/envío|envio|entrega|hurlingham/.test(t)) {
+        mensajeChat(
+            "Estamos en Hurlingham, Buenos Aires. La entrega dentro de Hurlingham no tiene costo. Para otras zonas, consultanos por WhatsApp.",
+            "ai-bot"
+        );
+        return;
+    }
+
+    if (/cuotas|cuota|pago|pagos/.test(t)) {
+        mensajeChat(
+            "¡Consultanos por WhatsApp para conocer las opciones de pago y cuotas disponibles para cada modelo!",
+            "ai-bot"
+        );
+        return;
+    }
+
+    const lista = recomendarProductos(texto);
+
+    if (lista.length > 0) {
+        mostrarRecomendaciones(lista);
+        return;
+    }
+
+    mensajeChat(
+        "No encontré modelos con esos filtros. Probá con otra categoría o consultanos por WhatsApp.",
+        "ai-bot"
+    );
 }
 
 if (formulario && entrada) {
@@ -470,7 +472,6 @@ if (formulario && entrada) {
 
         mensajeChat(texto, "ai-user");
         entrada.value = "";
-
         responderAI(texto);
     });
 }
@@ -478,16 +479,15 @@ if (formulario && entrada) {
 document.querySelectorAll("[data-prompt]").forEach(boton => {
     boton.addEventListener("click", () => {
         const texto = boton.dataset.prompt;
-
         mensajeChat(texto, "ai-user");
         responderAI(texto);
     });
 });
 
 // =====================================
-// INICIAR CATÁLOGO
+// INICIAR
 // =====================================
 
 renderProductos();
 
-console.log("SCENZI cargado correctamente con 38 modelos.");
+console.log(`SCENZI cargado correctamente: ${productos.length} modelos.`);
