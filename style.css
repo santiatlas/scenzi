@@ -1090,3 +1090,4 @@ body.carrito-abierto { overflow:hidden; }
     .carrito-panel { padding:20px 17px; }
     .carrito-flotante { right:15px; bottom:90px; }
 }
+/* SCENZI - INSTAGRAM CORREGIDO */.scenzi-instagram-section {    padding: 100px 20px;    text-align: center;    position: relative;    overflow: hidden;    background: radial-gradient(ellipse at center, rgba(198,166,107,.12), transparent 65%), linear-gradient(120deg, #08090b, #14171c);    border-top: 1px solid rgba(198,166,107,.2);    border-bottom: 1px solid rgba(198,166,107,.2);}.instagram-contenido {    max-width: 650px;    margin: 0 auto;}.instagram-icono-grande {    margin: 30px auto 20px;    color: 
