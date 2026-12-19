@@ -845,177 +845,101 @@ footer small,
     transform: scale(1.12);
 }
 
+
 /* =====================================
-   INSTAGRAM SCENZI - SECCIÓN DESTACADA
+   SCENZI - INSTAGRAM CORREGIDO
 ===================================== */
 
-.instagram-section {
+.scenzi-instagram-section {
+    display: block;
+    padding: 100px 20px;
+    text-align: center;
     position: relative;
-    min-height: 520px;
-    padding: 100px 10%;
-    display: grid;
-    grid-template-columns: 1.05fr 0.95fr;
-    align-items: center;
-    gap: 55px;
     overflow: hidden;
     background:
-        radial-gradient(ellipse at 78% 48%, rgba(198,166,107,.12), transparent 42%),
-        linear-gradient(120deg, #0b0c0f, #14171c);
-    border-top: 1px solid rgba(198,166,107,.16);
-    border-bottom: 1px solid rgba(198,166,107,.16);
+        radial-gradient(ellipse at center, rgba(198,166,107,.12), transparent 65%),
+        linear-gradient(120deg, #08090b, #14171c);
+    border-top: 1px solid rgba(198,166,107,.2);
+    border-bottom: 1px solid rgba(198,166,107,.2);
 }
 
-.instagram-content {
-    position: relative;
-    z-index: 2;
-    max-width: 560px;
+.instagram-contenido {
+    max-width: 650px;
+    margin: 0 auto;
 }
 
-.instagram-content h2 {
-    margin: 22px 0;
-    font-family: 'Orbitron', sans-serif;
-    font-size: clamp(30px, 4.5vw, 58px);
-    line-height: 1.25;
-    letter-spacing: -2px;
-}
-
-.instagram-content h2 span {
+.instagram-icono-grande {
+    margin: 30px auto 20px;
     color: var(--gold);
 }
 
-.instagram-content p {
-    max-width: 470px;
-    margin-bottom: 32px;
-    color: var(--gray);
-    font-size: 14px;
-    line-height: 2;
+.instagram-contenido h2 {
+    margin: 20px 0;
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(30px, 5vw, 55px);
 }
 
-.instagram-main-button {
-    display: inline-flex;
+.instagram-contenido h2 span {
+    color: var(--gold);
+}
+
+.instagram-contenido p {
+    max-width: 480px;
+    margin: 0 auto 25px;
+    color: var(--gray);
+    line-height: 1.8;
+}
+
+.instagram-usuario {
+    margin: 20px 0 28px;
+    color: var(--gold);
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: 3px;
+}
+
+.instagram-boton {
+    display: inline-flex !important;
     align-items: center;
     justify-content: center;
-    gap: 12px;
-    padding: 17px 24px;
+    min-width: 230px;
+    padding: 17px 30px;
     border: 1px solid var(--gold);
+    border-radius: 3px;
     background: var(--gold);
-    color: #08090b;
+    color: #08090b !important;
     font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 1.5px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-decoration: none !important;
+    cursor: pointer;
     transition: .3s ease;
 }
 
-.instagram-main-button:hover {
+.instagram-boton:hover {
     background: transparent;
-    color: var(--gold);
-    transform: translateY(-3px);
+    color: var(--gold) !important;
+    transform: translateY(-4px);
 }
 
-.instagram-main-button svg {
-    width: 21px;
-    height: 21px;
-    fill: none;
-    stroke: currentColor;
-    stroke-width: 1.8;
-}
-
-.instagram-main-button .instagram-dot {
-    fill: currentColor;
-    stroke: none;
-}
-
-.instagram-visual {
-    min-height: 330px;
-    position: relative;
-    display: grid;
-    place-items: center;
-}
-
-.instagram-frame {
-    position: absolute;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    border: 1px solid rgba(198,166,107,.5);
-    background: linear-gradient(145deg, rgba(28,31,36,.96), rgba(8,9,11,.98));
-    box-shadow: 0 25px 70px rgba(0,0,0,.35);
-}
-
-.instagram-frame-main {
-    width: min(330px, 75%);
-    height: 300px;
-    padding: 25px;
-    transform: rotate(-5deg);
-}
-
-.instagram-frame-top,
-.instagram-frame-bottom {
-    color: var(--gold);
-    font-family: 'Orbitron', sans-serif;
+.instagram-pie {
+    display: block;
+    margin-top: 35px;
+    color: var(--gray);
     font-size: 9px;
     letter-spacing: 3px;
 }
 
-.instagram-frame-main strong {
-    color: #f4f4f4;
-    font-family: 'Orbitron', sans-serif;
-    font-size: clamp(30px, 4vw, 48px);
-    line-height: 1.2;
-    letter-spacing: 2px;
+footer .scenzi-instagram {
+    display: inline-flex;
+    padding: 12px 20px;
+    border: 1px solid var(--gold);
+    color: var(--gold) !important;
+    text-decoration: none;
 }
 
-.instagram-frame-small {
-    right: 0;
-    bottom: 0;
-    width: 155px;
-    height: 145px;
-    padding: 18px;
-    align-items: flex-start;
-    transform: rotate(7deg);
-    z-index: 2;
-}
-
-.instagram-frame-small span {
-    color: var(--gold);
-    font-size: 25px;
-}
-
-.instagram-frame-small strong {
-    color: #f4f4f4;
-    font-family: 'Orbitron', sans-serif;
-    font-size: 17px;
-    letter-spacing: 2px;
-}
-
-.instagram-frame-small small {
-    color: var(--gold);
-    font-size: 8px;
-    letter-spacing: 1px;
-}
-
-.instagram-orbit {
-    position: absolute;
-    width: 360px;
-    height: 360px;
-    border: 1px solid rgba(198,166,107,.15);
-    border-radius: 50%;
-}
-
-@media (max-width: 750px) {
-    .instagram-section {
-        grid-template-columns: 1fr;
-        padding: 75px 7%;
-        gap: 25px;
-    }
-
-    .instagram-visual {
-        min-height: 310px;
-    }
-
-    .instagram-frame-small {
-        right: 4%;
-    }
+footer .scenzi-instagram:hover {
+    background: var(--gold);
+    color: #08090b !important;
 }
 
 
