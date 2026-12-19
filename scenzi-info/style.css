@@ -844,112 +844,249 @@ footer small,
     color: #ffffff;
     transform: scale(1.12);
 }
+
 /* =====================================
-   SCENZI - GRAN APARTADO INSTAGRAM
+   INSTAGRAM SCENZI - SECCIÓN DESTACADA
 ===================================== */
 
-.scenzi-instagram-section {
+.instagram-section {
     position: relative;
-    width: 100%;
-    min-height: 580px;
-    padding: 90px 20px;
-    display: flex;
-    justify-content: center;
+    min-height: 520px;
+    padding: 100px 10%;
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
     align-items: center;
-    text-align: center;
+    gap: 55px;
     overflow: hidden;
     background:
-        radial-gradient(ellipse at center, rgba(198,166,107,0.13), transparent 65%),
-        #08090b;
-    border-top: 1px solid rgba(198,166,107,0.2);
-    border-bottom: 1px solid rgba(198,166,107,0.2);
+        radial-gradient(ellipse at 78% 48%, rgba(198,166,107,.12), transparent 42%),
+        linear-gradient(120deg, #0b0c0f, #14171c);
+    border-top: 1px solid rgba(198,166,107,.16);
+    border-bottom: 1px solid rgba(198,166,107,.16);
 }
 
-.instagram-contenido {
-    max-width: 750px;
-    width: 100%;
-    margin: auto;
+.instagram-content {
+    position: relative;
+    z-index: 2;
+    max-width: 560px;
 }
 
-.instagram-icono-grande {
-    color: #c6a66b;
-    margin: 35px auto 25px;
-}
-
-.scenzi-instagram-section h2 {
+.instagram-content h2 {
+    margin: 22px 0;
     font-family: 'Orbitron', sans-serif;
-    font-size: clamp(35px, 6vw, 65px);
+    font-size: clamp(30px, 4.5vw, 58px);
+    line-height: 1.25;
+    letter-spacing: -2px;
+}
+
+.instagram-content h2 span {
+    color: var(--gold);
+}
+
+.instagram-content p {
+    max-width: 470px;
+    margin-bottom: 32px;
+    color: var(--gray);
+    font-size: 14px;
+    line-height: 2;
+}
+
+.instagram-main-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 17px 24px;
+    border: 1px solid var(--gold);
+    background: var(--gold);
+    color: #08090b;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    transition: .3s ease;
+}
+
+.instagram-main-button:hover {
+    background: transparent;
+    color: var(--gold);
+    transform: translateY(-3px);
+}
+
+.instagram-main-button svg {
+    width: 21px;
+    height: 21px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+}
+
+.instagram-main-button .instagram-dot {
+    fill: currentColor;
+    stroke: none;
+}
+
+.instagram-visual {
+    min-height: 330px;
+    position: relative;
+    display: grid;
+    place-items: center;
+}
+
+.instagram-frame {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border: 1px solid rgba(198,166,107,.5);
+    background: linear-gradient(145deg, rgba(28,31,36,.96), rgba(8,9,11,.98));
+    box-shadow: 0 25px 70px rgba(0,0,0,.35);
+}
+
+.instagram-frame-main {
+    width: min(330px, 75%);
+    height: 300px;
+    padding: 25px;
+    transform: rotate(-5deg);
+}
+
+.instagram-frame-top,
+.instagram-frame-bottom {
+    color: var(--gold);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+.instagram-frame-main strong {
+    color: #f4f4f4;
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(30px, 4vw, 48px);
     line-height: 1.2;
     letter-spacing: 2px;
-    color: #ffffff;
-    margin: 20px 0;
 }
 
-.scenzi-instagram-section h2 span {
-    color: #c6a66b;
+.instagram-frame-small {
+    right: 0;
+    bottom: 0;
+    width: 155px;
+    height: 145px;
+    padding: 18px;
+    align-items: flex-start;
+    transform: rotate(7deg);
+    z-index: 2;
 }
 
-.scenzi-instagram-section p {
-    color: #b8b8b8;
-    font-family: 'Inter', sans-serif;
-    font-size: 16px;
-    line-height: 1.8;
-    max-width: 520px;
-    margin: 25px auto;
+.instagram-frame-small span {
+    color: var(--gold);
+    font-size: 25px;
 }
 
-.instagram-usuario {
-    color: #c6a66b;
+.instagram-frame-small strong {
+    color: #f4f4f4;
     font-family: 'Orbitron', sans-serif;
-    font-size: 19px;
-    letter-spacing: 3px;
-    margin: 30px 0;
-}
-
-.instagram-boton {
-    display: inline-block;
-    padding: 19px 38px;
-    border: 1px solid #c6a66b;
-    color: #c6a66b;
-    text-decoration: none;
-    font-family: 'Inter', sans-serif;
-    font-size: 13px;
-    font-weight: 700;
+    font-size: 17px;
     letter-spacing: 2px;
-    transition: 0.3s ease;
 }
 
-.instagram-boton:hover {
-    background: #c6a66b;
-    color: #08090b;
-    transform: translateY(-4px);
-    box-shadow: 0 10px 35px rgba(198,166,107,0.2);
+.instagram-frame-small small {
+    color: var(--gold);
+    font-size: 8px;
+    letter-spacing: 1px;
 }
 
-.instagram-pie {
-    display: block;
-    margin-top: 45px;
-    color: #777;
-    font-size: 10px;
-    letter-spacing: 3px;
+.instagram-orbit {
+    position: absolute;
+    width: 360px;
+    height: 360px;
+    border: 1px solid rgba(198,166,107,.15);
+    border-radius: 50%;
 }
 
-@media (max-width: 600px) {
-    .scenzi-instagram-section {
-        min-height: 500px;
-        padding: 70px 20px;
+@media (max-width: 750px) {
+    .instagram-section {
+        grid-template-columns: 1fr;
+        padding: 75px 7%;
+        gap: 25px;
     }
 
-    .scenzi-instagram-section p {
-        font-size: 14px;
+    .instagram-visual {
+        min-height: 310px;
     }
 
-    .instagram-boton {
-        padding: 16px 25px;
+    .instagram-frame-small {
+        right: 4%;
     }
 }
 
-/* SLOGAN MÁS LENTO */
-.scenzi-marquee-track {
-    animation-duration: 120s;
+
+/* =====================================
+   SCENZI - CARRITO DE COMPRAS
+   Compatible con el script.js actual
+===================================== */
+
+.nav-button { cursor:pointer; white-space:nowrap; }
+#contadorCarrito, #contadorCarritoFlotante {
+    display:inline-grid; place-items:center; min-width:21px; height:21px;
+    margin-left:5px; padding:0 5px; border-radius:50px;
+    background:var(--gold); color:#08090b; font-size:11px; font-weight:800;
+}
+.boton-carrito {
+    display:block; width:100%; margin-top:9px; padding:13px;
+    border:1px solid var(--gold); background:var(--gold); color:#08090b;
+    text-align:center; font-size:10px; font-weight:700; letter-spacing:1.5px;
+    cursor:pointer; transition:.3s;
+}
+.boton-carrito:hover { background:transparent; color:var(--gold); }
+.producto-cuotas { color:var(--gold); font-size:13px; font-weight:600; margin:10px 0 15px; letter-spacing:.3px; }
+
+.carrito-fondo {
+    position:fixed; inset:0; z-index:1998; background:rgba(0,0,0,.75);
+    opacity:0; visibility:hidden; pointer-events:none; transition:.3s;
+}
+.carrito-fondo.visible, .carrito-fondo.abierto {
+    opacity:1; visibility:visible; pointer-events:auto;
+}
+.carrito-panel {
+    position:fixed; z-index:1999; top:0; right:0; width:min(450px,100%);
+    height:100vh; height:100dvh; padding:25px; display:flex; flex-direction:column;
+    background:#101216; color:#f4f4f4; border-left:1px solid rgba(198,166,107,.45);
+    box-shadow:-15px 0 60px rgba(0,0,0,.5); transform:translateX(105%);
+    visibility:hidden; transition:transform .35s ease, visibility .35s;
+}
+.carrito-panel.abierto { transform:translateX(0); visibility:visible; }
+body.carrito-abierto { overflow:hidden; }
+.carrito-header { display:flex; justify-content:space-between; align-items:center; padding-bottom:20px; border-bottom:1px solid var(--line); }
+.carrito-header h2 { margin:0; font-family:'Orbitron',sans-serif; font-size:22px; color:#fff; }
+.carrito-header h2 span { color:var(--gold); }
+.carrito-cerrar { width:40px; height:40px; border:1px solid var(--gold); background:transparent; color:var(--gold); font-size:28px; cursor:pointer; }
+.carrito-items { flex:1; overflow-y:auto; padding:18px 0; }
+.carrito-vacio { padding:35px 10px; color:var(--gray); text-align:center; font-size:13px; }
+.carrito-item { display:flex; flex-direction:column; gap:10px; padding:15px; margin-bottom:12px; border:1px solid rgba(198,166,107,.2); background:#15181e; border-radius:8px; }
+.carrito-item-datos { display:flex; flex-direction:column; gap:6px; }
+.carrito-item-datos strong { font-family:'Orbitron',sans-serif; font-size:11px; line-height:1.6; color:#fff; }
+.carrito-item-datos span { color:var(--gold); font-size:13px; font-weight:600; }
+.carrito-controles { display:flex; align-items:center; gap:12px; }
+.carrito-controles button { width:30px; height:30px; border:1px solid rgba(198,166,107,.5); border-radius:4px; background:transparent; color:var(--gold); cursor:pointer; font-size:18px; }
+.carrito-controles span { min-width:20px; text-align:center; color:#fff; font-size:13px; }
+.carrito-subtotal { color:var(--gold); font-size:15px; }
+.carrito-quitar { align-self:flex-start; border:0; background:transparent; color:#e18b8b; font-size:11px; cursor:pointer; }
+.carrito-quitar:hover { text-decoration:underline; }
+.carrito-resumen { padding-top:17px; border-top:1px solid rgba(198,166,107,.35); }
+.carrito-linea { display:flex; justify-content:space-between; align-items:center; margin-bottom:13px; color:var(--gray); font-size:13px; }
+.carrito-linea strong { color:var(--white); }
+.carrito-total { margin-top:18px; color:var(--gold); font-family:'Orbitron',sans-serif; font-size:14px; }
+.carrito-total strong { color:var(--gold); font-size:23px; }
+.carrito-cuotas { margin:12px 0 17px; color:var(--gold); font-size:12px; text-align:center; line-height:1.7; }
+.carrito-finalizar { width:100%; padding:16px 10px; border:1px solid var(--gold); background:var(--gold); color:#08090b; font-size:10px; font-weight:800; letter-spacing:1px; cursor:pointer; transition:.3s; }
+.carrito-finalizar:hover { background:transparent; color:var(--gold); }
+.carrito-finalizar:disabled, .carrito-vaciar:disabled { opacity:.4; cursor:not-allowed; }
+.carrito-vaciar { display:block; margin:13px auto 0; padding:8px; border:0; background:transparent; color:var(--gray); font-size:10px; letter-spacing:1px; cursor:pointer; }
+.carrito-vaciar:hover { color:#e18b8b; }
+.carrito-flotante { position:fixed; right:25px; bottom:95px; z-index:900; display:flex; align-items:center; gap:5px; padding:13px 17px; border:1px solid var(--gold); border-radius:40px; background:#111419; color:var(--gold); font-size:17px; cursor:pointer; box-shadow:0 5px 25px rgba(0,0,0,.4); transition:.3s; }
+.carrito-flotante:hover { transform:translateY(-3px); background:var(--gold); color:#08090b; }
+.carrito-flotante #contadorCarritoFlotante { margin-left:2px; }
+
+@media (max-width:650px) {
+    .carrito-panel { padding:20px 17px; }
+    .carrito-flotante { right:15px; bottom:90px; }
 }

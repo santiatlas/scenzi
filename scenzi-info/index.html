@@ -5,20 +5,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#08090b">
-
     <title>SCENZI | Relojes y elegancia</title>
     <meta name="description" content="Descubrí la colección de relojes SCENZI. Elegancia, estilo y personalidad.">
-
     <link rel="stylesheet" href="style.css">
-
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
-
 <body>
 
-    <p class="scenzi-frase" id="fraseScenzi">
-        ELEGANCIA EN CADA SEGUNDO
-    </p>
+    <p class="scenzi-frase" id="fraseScenzi">ELEGANCIA EN CADA SEGUNDO</p>
 
     <header class="navbar">
         <a href="#inicio" class="logo">SCENZI<span>.</span></a>
@@ -31,10 +25,11 @@
             <a href="#contacto">CONTACTO</a>
         </nav>
 
-        <a href="#catalogo" class="nav-button">EXPLORAR ↗</a>
+        <button class="nav-button" id="abrirCarrito" type="button">
+            🛒 CARRITO <span id="contadorCarrito">0</span>
+        </button>
     </header>
 
-    <!-- SLOGAN EN MOVIMIENTO -->
     <div class="scenzi-marquee">
         <div class="scenzi-marquee-track">
             <span>SCENZI • ELEGANCIA • ESTILO • PRECISIÓN •</span>
@@ -42,7 +37,6 @@
         </div>
     </div>
 
-    <!-- RELOJ DIGITAL -->
     <div class="scenzi-reloj">
         <span class="reloj-etiqueta">HORA ACTUAL</span>
         <span id="relojDigital">00:00:00</span>
@@ -50,24 +44,13 @@
     </div>
 
     <main>
-
-        <!-- PORTADA -->
         <section id="inicio" class="hero">
             <div class="hero-content">
                 <span class="eyebrow">BIENVENIDO A NUESTRA PÁGINA OFICIAL / 2026</span>
-
-                <h1>
-                    SCENZILLO<br>
-                    <span>Y ELEGANTE.</span>
-                </h1>
-
+                <h1>SCENZILLO<br><span>Y ELEGANTE.</span></h1>
                 <p>El tiempo pasa. Tu estilo permanece.</p>
-
-                <a href="#catalogo" class="main-button">
-                    DESCUBRIR COLECCIÓN ↗
-                </a>
+                <a href="#catalogo" class="main-button">DESCUBRIR COLECCIÓN ↗</a>
             </div>
-
             <div class="hero-decoration">TEMPO</div>
             <div class="hero-bottom">IT'S TIME TO FORGE YOUR STYLE</div>
             <div class="scenzi-sello">SCENZI</div>
@@ -75,7 +58,6 @@
 
         <div class="scenzi-separador"></div>
 
-        <!-- CATÁLOGO -->
         <section id="catalogo" class="catalog">
             <div class="section-heading">
                 <div>
@@ -86,13 +68,7 @@
             </div>
 
             <div class="catalogo-controles">
-                <input
-                    type="search"
-                    id="buscadorProductos"
-                    placeholder="Buscar un reloj..."
-                    aria-label="Buscar relojes"
-                >
-
+                <input type="search" id="buscadorProductos" placeholder="Buscar un reloj..." aria-label="Buscar relojes">
                 <select id="filtroCategoria" aria-label="Filtrar por categoría">
                     <option value="todos">Todos los relojes</option>
                     <option value="clasico">Clásicos</option>
@@ -109,136 +85,98 @@
 
         <div class="scenzi-separador"></div>
 
-        <!-- NOSOTROS -->
         <section id="nosotros" class="about">
             <span class="eyebrow">SOBRE SCENZI</span>
-
-            <h2>
-                ¿QUÉ ESPERAS<br>
-                PARA RENOVAR TU ESTILO<span>.
-            </h2>
-
-            <p>
-                En SCENZI creemos que cada detalle importa.
-                Descubrí relojes que acompañan tu identidad
-                y definen tu manera de ver el tiempo.
-            </p>
+            <h2>¿QUÉ ESPERAS<br>PARA RENOVAR TU ESTILO<span>.</span></h2>
+            <p>En SCENZI creemos que cada detalle importa. Descubrí relojes que acompañan tu identidad y definen tu manera de ver el tiempo.</p>
         </section>
 
         <div class="scenzi-separador"></div>
 
-        <!-- INSTAGRAM SCENZI -->
         <section id="instagram" class="scenzi-instagram-section">
-
             <div class="instagram-contenido">
-
                 <span class="eyebrow">NUESTRA COMUNIDAD</span>
-
                 <div class="instagram-icono-grande">
-                    <svg viewBox="0 0 24 24" width="58" height="58"
-                         fill="none" stroke="currentColor"
-                         stroke-width="1.3">
+                    <svg viewBox="0 0 24 24" width="58" height="58" fill="none" stroke="currentColor" stroke-width="1.3">
                         <rect x="3" y="3" width="18" height="18" rx="5"/>
                         <circle cx="12" cy="12" r="4"/>
                         <circle cx="18" cy="6" r="1" fill="currentColor"/>
                     </svg>
                 </div>
-
-                <h2>
-                    SEGUINOS EN<br>
-                    <span>INSTAGRAM.</span>
-                </h2>
-
-                <p>
-                    Descubrí nuestros nuevos modelos, novedades,
-                    ofertas especiales y mucho más.
-                </p>
-
-                <div class="instagram-usuario">
-                    @SCENZI
-                </div>
-
-                <a
-                    href="https://www.instagram.com/"
-                    class="instagram-boton"
-                    target="_blank"
-                    rel="noopener"
-                >
-                    VISITAR INSTAGRAM ↗
-                </a>
-
-                <span class="instagram-pie">
-                    SCENZI · ELEGANCIA EN CADA SEGUNDO
-                </span>
-
+                <h2>SEGUINOS EN<br><span>INSTAGRAM.</span></h2>
+                <p>Descubrí nuestros nuevos modelos, novedades, ofertas especiales y mucho más.</p>
+                <div class="instagram-usuario">@SCENZI.AR</div>
+                <a href="https://www.instagram.com/scenzi.ar/" class="instagram-boton" target="_blank" rel="noopener">VISITAR INSTAGRAM ↗</a>
+                <span class="instagram-pie">SCENZI · ELEGANCIA EN CADA SEGUNDO</span>
             </div>
-
         </section>
 
         <div class="scenzi-separador"></div>
 
-        <!-- CONTACTO -->
         <section id="contacto" class="contact">
             <span class="eyebrow">CONTACTANOS</span>
-
-            <h2>
-                YOUR TIME<br>
-                STARTS NOW<span>.</span>
-            </h2>
-
-            <a
-                href="#"
-                id="contact-whatsapp"
-                class="main-button"
-                target="_blank"
-                rel="noopener"
-            >
-                CONTACTAR POR WHATSAPP ↗
-            </a>
-
+            <h2>YOUR TIME<br>STARTS NOW<span>.</span></h2>
+            <a href="#" id="contact-whatsapp" class="main-button" target="_blank" rel="noopener">CONTACTAR POR WHATSAPP ↗</a>
             <p>Hurlingham · Buenos Aires · Argentina</p>
         </section>
-
     </main>
 
-    <!-- PIE DE PÁGINA -->
     <footer>
         <a href="#inicio" class="logo">SCENZI<span>.</span></a>
-
         <p>IT'S TIME TO FORGE YOUR STYLE</p>
-
-        <a href="https://www.instagram.com/"
-           class="scenzi-instagram"
-           target="_blank"
-           rel="noopener">
-            INSTAGRAM ↗
-        </a>
-
+        <a href="https://www.instagram.com/scenzi.ar/" class="scenzi-instagram" target="_blank" rel="noopener">INSTAGRAM ↗</a>
         <small>© 2026 SCENZI. ALL RIGHTS RESERVED.</small>
     </footer>
 
+    <!-- CARRITO SCENZI -->
+    <div id="carritoFondo" class="carrito-fondo"></div>
+
+    <aside id="carritoPanel" class="carrito-panel" aria-label="Carrito de compras" aria-hidden="true">
+        <div class="carrito-header">
+            <div>
+                <span class="eyebrow">SCENZI SHOPPING</span>
+                <h2>MI CARRITO<span>.</span></h2>
+            </div>
+            <button id="cerrarCarrito" class="carrito-cerrar" type="button" aria-label="Cerrar carrito">×</button>
+        </div>
+
+        <div id="carritoItems" class="carrito-items">
+            <p class="carrito-vacio">Tu carrito está vacío.</p>
+        </div>
+
+        <div class="carrito-resumen">
+            <div class="carrito-linea">
+                <span>Productos</span>
+                <strong id="carritoCantidad">0</strong>
+            </div>
+            <div class="carrito-linea carrito-total">
+                <span>TOTAL</span>
+                <strong id="carritoTotal">$0</strong>
+            </div>
+            <p id="carritoCuotas" class="carrito-cuotas">Las cuotas aparecerán al agregar productos.</p>
+            <button id="finalizarCompra" class="carrito-finalizar" type="button">FINALIZAR PEDIDO POR WHATSAPP ↗</button>
+            <button id="vaciarCarrito" class="carrito-vaciar" type="button">VACIAR CARRITO</button>
+        </div>
+    </aside>
+
+    <button id="carritoFlotante" class="carrito-flotante" type="button" aria-label="Abrir carrito">
+        🛒 <span id="contadorCarritoFlotante">0</span>
+    </button>
+
     <div id="scenzi-luz"></div>
 
-    <button id="volverArriba" aria-label="Volver al inicio">
-        ↑
-    </button>
+    <button id="volverArriba" aria-label="Volver al inicio">↑</button>
 
     <!-- SCENZI AI -->
-    <button id="scenziAiLauncher" type="button" aria-label="Abrir asistente SCENZI AI">
-        ✦ SCENZI AI
-    </button>
+    <button id="scenziAiLauncher" type="button" aria-label="Abrir asistente SCENZI AI">✦ SCENZI AI</button>
 
     <section id="scenziAiPanel" aria-label="Asistente SCENZI AI" aria-hidden="true">
-
         <div class="ai-header">
             <div>
                 <strong>SCENZI AI</strong>
                 <span>Tu asesor personal de relojes</span>
             </div>
-
-            <button id="scenziAiClose" type="button" aria-label="Cerrar chat">
-                ×
-            </button>
+            <button id="scenziAiClose" type="button" aria-label="Cerrar chat">×</button>
         </div>
 
         <div id="scenziAiMessages" aria-live="polite">
@@ -257,19 +195,11 @@
         </div>
 
         <form id="scenziAiForm">
-            <input
-                type="text"
-                id="scenziAiInput"
-                placeholder="Escribí qué reloj buscás..."
-                autocomplete="off"
-                required
-            >
+            <input type="text" id="scenziAiInput" placeholder="Escribí qué reloj buscás..." autocomplete="off" required>
             <button type="submit">➤</button>
         </form>
-
     </section>
 
-    <script src="script.js?v=20261217"></script>
-
+    <script src="script.js?v=20261219-carrito"></script>
 </body>
 </html>

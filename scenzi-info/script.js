@@ -9,35 +9,29 @@ const productos = [
     {nombre:"CASIO DAYDATE - MTP", precio:74900, categoria:"clasico", imagen:"https://d22fxaf9t8d39k.cloudfront.net/b093c2b7f04cc598547a4a58ec8fe4cdcc227c6bcef3751c2e7799a3662c9d38403882.png"},
     {nombre:"CASIO MTP-B145", precio:72100, categoria:"elegante", imagen:"https://d22fxaf9t8d39k.cloudfront.net/e6445672c0d6fd573ecad281262de9053516f95f8a3688c7bfdb7044ea198578403882.png"},
     {nombre:"CASIO AQ-230", precio:69999, categoria:"clasico", imagen:"https://d22fxaf9t8d39k.cloudfront.net/71444ea2d53c1d13bbc54b4cd66184d52c79e70ff0c010a2466a20f459dd91a9403882.jpg"},
-
     {nombre:"LÍNEA BASIC 0080 H", precio:32100, categoria:"clasico", imagen:"https://d22fxaf9t8d39k.cloudfront.net/172d309d122df36ce6d335b38456d65a215b6f032fafa3d46b7232fd32abd08e403882.png"},
     {nombre:"LÍNEA BASIC 0059 H", precio:38999, categoria:"clasico", imagen:"https://d22fxaf9t8d39k.cloudfront.net/e4d7b8a9cbed8ad2ba37d63c6457a68b925fcf5485a5cf3955098d125236cd91403882.jpg"},
     {nombre:"LÍNEA BASIC 0119", precio:35200, categoria:"clasico", imagen:"https://d22fxaf9t8d39k.cloudfront.net/604247a4971769db75f928e8a58310625f9bcf5f13b77fb24082f59e9d6cc14b403882.jpg"},
     {nombre:"LÍNEA BASIC 0116", precio:34999, categoria:"clasico", imagen:"https://d22fxaf9t8d39k.cloudfront.net/5eaa113453fd87b45d6d82e4991839bfe7550ae4ae2deee634417ba9b51bad9c403882.jpg"},
     {nombre:"LÍNEA BASIC 0115", precio:34100, categoria:"clasico", imagen:"https://d22fxaf9t8d39k.cloudfront.net/fc8b99be21b31b35145668397621af591fdba811c088b04f8fe54c12d892681d403882.png"},
     {nombre:"TOMI DAY-DATE", precio:42100, categoria:"clasico", imagen:"https://d22fxaf9t8d39k.cloudfront.net/703448097d65179ccfa02e9ef910bda440153dcf70ec192730b593b311b96ad1403882.jpg"},
-
     {nombre:"LÍNEA DEPORTIVA SUMERGIBLE 0009", precio:45200, categoria:"sumergible", imagen:"https://d22fxaf9t8d39k.cloudfront.net/ec7fb5684268e3f05aef42ac72ef6aa3eef6e5aba32e469390bf582e89ee36aa403882.png"},
     {nombre:"TOMI SUMERGIBLE 004", precio:42100, categoria:"sumergible", imagen:"https://d22fxaf9t8d39k.cloudfront.net/96a4f4cefb6ae00876d4363623f8d67753a70dfcae107c49047b94e969fed12b403882.jpg"},
     {nombre:"LÍNEA DEPORTIVA SUMERGIBLE 0010", precio:45200, categoria:"sumergible", imagen:"https://d22fxaf9t8d39k.cloudfront.net/4d1a178b8e907af100d820ac9517bfb504f322f953eccd11be6b565e0fb337af403882.png"},
     {nombre:"LÍNEA DEPORTIVA SUMERGIBLE 0008", precio:44999, categoria:"sumergible", imagen:"https://d22fxaf9t8d39k.cloudfront.net/1ff50b452bfb0fb40d8b3c4ef79295a8507ff55797b5eec57fa06bf06d3eea2e403882.jpg"},
     {nombre:"LÍNEA DEPORTIVA SUMERGIBLE 0006", precio:44200, categoria:"sumergible", imagen:"https://d22fxaf9t8d39k.cloudfront.net/8e7175066058e33303f5eed90ae287c1250a069e80087f109d68ef5f7995c373403882.png"},
-
     {nombre:"G-SHOCK MUD 007", precio:89999, categoria:"deportivo", imagen:"https://d22fxaf9t8d39k.cloudfront.net/83288226d673813600be60efcc15b355cf886da1b1eae97ec44b03d4e0fa6d6e403882.png"},
     {nombre:"G-SHOCK G-SQUAD", precio:84200, categoria:"deportivo", imagen:"https://d22fxaf9t8d39k.cloudfront.net/dcb9d4268202c44f0449d853559167c0fcf10b7936e18d4a5372091bbeb10b3f403882.jpg"},
     {nombre:"G-SHOCK GA-2100 BEIGE", precio:79999, categoria:"deportivo", imagen:"https://d22fxaf9t8d39k.cloudfront.net/751a3639a592822adc367d84b69885e3d765eb6895a66363700825f66ab9d539403882.jpg"},
     {nombre:"G-SHOCK GA-2100 BLUE", precio:79900, categoria:"deportivo", imagen:"https://d22fxaf9t8d39k.cloudfront.net/eaf7ae4fa8c297f9064d607dbe7d13cae3ea7ecf2e9b9e2b3a748ed685cdc1bf403882.jpg"},
     {nombre:"G-SHOCK MUDMASTER", precio:99999, categoria:"deportivo", imagen:"https://d22fxaf9t8d39k.cloudfront.net/c24d6bdd7bf235c7840e3547d782abb289450c057d7ad92db91ddfa0295ffeb7403882.jpg"},
     {nombre:"G-SHOCK MT-G IV", precio:112100, categoria:"deportivo", imagen:"https://d22fxaf9t8d39k.cloudfront.net/b25cbd951e0bedc5e4a466d189757efaa89b011f8dabb6d4c15d9c846e237566403882.png"},
-
     {nombre:"G-SHOCK WS-1400H", precio:49999, categoria:"digital", imagen:"https://d22fxaf9t8d39k.cloudfront.net/d8876b4146c8d66e425a4df4567d164ee03bb3242c202cbb8239cdbb7ef348db403882.jpg"},
     {nombre:"G-SHOCK GBX-100", precio:69999, categoria:"digital", imagen:"https://d22fxaf9t8d39k.cloudfront.net/08ed00d021c969c335e40355f47d604b33ebf335f0d75fe8895f288057f2f0f7403882.jpg"},
-
     {nombre:"TAG HEUER - FÓRMULA II", precio:89999, categoria:"marca", imagen:"https://d22fxaf9t8d39k.cloudfront.net/1a072abfc011d309952fbf319fb6a823eb739ec335a7fe37963d170c3282d401403882.jpg"},
     {nombre:"CARTIER CRONOS", precio:94999, categoria:"marca", imagen:"https://d22fxaf9t8d39k.cloudfront.net/72111187353d90c4d5e1c6ff70027861fb3ef5ded981e4a6680b640cb3041951403882.jpg"},
     {nombre:"ROLEX OYSTER A01", precio:109999, categoria:"marca", imagen:"https://d22fxaf9t8d39k.cloudfront.net/6eb483bfa8561c4d9d8bbfa2f2491207a5704810397c2bd9118f7fedad0592ac403882.jpg"},
     {nombre:"ROLEX I AA+", precio:99999, categoria:"marca", imagen:"https://d22fxaf9t8d39k.cloudfront.net/d1968e2f6c1a77cdc655dc052035c9584693ecc3a909bc96b4f0be05c1c84797403882.jpg"},
-
     {nombre:"CASIO MTP-1302 H", precio:49999, categoria:"clasico", imagen:"https://d22fxaf9t8d39k.cloudfront.net/29aea2e0aba3cbcc65483b2387269fb4e293f85881fdd1cb44216640c4c54981403882.png"},
     {nombre:"CASIO MTP-1370 II H", precio:49999, categoria:"clasico", imagen:"https://d22fxaf9t8d39k.cloudfront.net/119ad93040c35230c2a84f856ba5339068e890e0f8cc0df18c161047eecc8068403882.png"},
     {nombre:"CASIO F91-W H", precio:39999, categoria:"digital", imagen:"https://d22fxaf9t8d39k.cloudfront.net/880932b62557231051abe4d51a4e10f00ceb81eec94715c13081bb4ed88adee1403882.jpg"},
@@ -86,6 +80,29 @@ function precioOferta(producto) {
     return Math.round(producto.precio * (1 - descuentoProducto(producto) / 100));
 }
 
+// =====================================
+// CUOTAS
+// =====================================
+
+function calcularCuotas(producto) {
+    const total = precioOferta(producto);
+    const cantidad = total <= 50000 ? 2 : 3;
+    const valorCuota = total / cantidad;
+    return `${cantidad} cuotas de ${precio(valorCuota)}`;
+}
+
+const estiloCuotas = document.createElement("style");
+estiloCuotas.textContent = `
+    .producto-cuotas {
+        color: #c6a66b;
+        font-size: 14px;
+        font-weight: 600;
+        margin: 10px 0 15px;
+        letter-spacing: 0.3px;
+    }
+`;
+document.head.appendChild(estiloCuotas);
+
 function esOfertaNavidena(producto) {
     return ofertasNavidenas.includes(producto.nombre);
 }
@@ -93,16 +110,17 @@ function esOfertaNavidena(producto) {
 function consultar(reloj) {
     const porcentaje = descuentoProducto(reloj);
     const valorFinal = precioOferta(reloj);
+    const cuotas = calcularCuotas(reloj);
 
     const mensaje = porcentaje > 0
-        ? `Hola, me interesaba el modelo ${reloj.nombre}. Quería saber su valor con el ${porcentaje}% OFF: ${precio(valorFinal)} y si está disponible.`
-        : `Hola, me interesaba el modelo ${reloj.nombre}. Quería saber su valor de ${precio(reloj.precio)} y si está disponible.`;
+        ? `Hola, me interesaba el modelo ${reloj.nombre}. Quería saber su valor con el ${porcentaje}% OFF: ${precio(valorFinal)}. Tiene ${cuotas}. ¿Está disponible?`
+        : `Hola, me interesaba el modelo ${reloj.nombre}. Quería saber su valor de ${precio(reloj.precio)}. Tiene ${cuotas}. ¿Está disponible?`;
 
     return `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(mensaje)}`;
 }
 
 // =====================================
-// CATÁLOGO
+// CATÁLOGO Y TARJETAS
 // =====================================
 
 const contenedor = document.getElementById("productos");
@@ -182,6 +200,11 @@ function renderProductos() {
             tarjeta.append(foto, categoriaTexto, nombre, valor);
         }
 
+        const infoCuotas = document.createElement("p");
+        infoCuotas.className = "producto-cuotas";
+        infoCuotas.textContent = `✦ ${calcularCuotas(p)}`;
+        tarjeta.append(infoCuotas);
+
         const boton = document.createElement("a");
         boton.className = "boton";
         boton.href = consultar(p);
@@ -189,7 +212,13 @@ function renderProductos() {
         boton.rel = "noopener";
         boton.textContent = "CONSULTAR POR WHATSAPP ↗";
 
-        tarjeta.append(boton);
+        const agregar = document.createElement("button");
+        agregar.type = "button";
+        agregar.className = "boton-carrito";
+        agregar.textContent = "🛒 AGREGAR AL CARRITO";
+        agregar.addEventListener("click", () => agregarAlCarrito(p.nombre));
+
+        tarjeta.append(boton, agregar);
         contenedor.append(tarjeta);
     });
 
@@ -215,7 +244,7 @@ if (contacto) {
 }
 
 // =====================================
-// INSTAGRAM - TODOS LOS ENLACES
+// INSTAGRAM
 // =====================================
 
 document.querySelectorAll(".scenzi-instagram, .instagram-boton").forEach(enlace => {
@@ -441,7 +470,7 @@ function responderAI(texto) {
 
     if (/cuotas|cuota|pago|pagos/.test(t)) {
         mensajeChat(
-            "¡Consultanos por WhatsApp para conocer las opciones de pago y cuotas disponibles para cada modelo!",
+            "¡En SCENZI tenemos cuotas! ✦ Hasta $50.000 podés pagar en 2 cuotas y superando los $50.000, en 3 cuotas.",
             "ai-bot"
         );
         return;
@@ -480,6 +509,272 @@ document.querySelectorAll("[data-prompt]").forEach(boton => {
         responderAI(texto);
     });
 });
+
+// =====================================
+// CARRITO SCENZI
+// =====================================
+
+const CLAVE_CARRITO = "scenzi_carrito_v1";
+let carrito = cargarCarrito();
+
+function cargarCarrito() {
+    try {
+        const guardado = JSON.parse(localStorage.getItem(CLAVE_CARRITO) || "[]");
+        if (!Array.isArray(guardado)) return [];
+
+        return guardado
+            .filter(item => item && typeof item.nombre === "string" && Number(item.cantidad) > 0)
+            .map(item => ({
+                nombre: item.nombre,
+                cantidad: Math.max(1, Math.floor(Number(item.cantidad)))
+            }))
+            .filter(item => productos.some(p => p.nombre === item.nombre));
+    } catch (error) {
+        return [];
+    }
+}
+
+function guardarCarrito() {
+    try {
+        localStorage.setItem(CLAVE_CARRITO, JSON.stringify(carrito));
+    } catch (error) {
+        console.warn("No se pudo guardar el carrito en este navegador.", error);
+    }
+}
+
+function productoDelCarrito(nombre) {
+    return productos.find(p => p.nombre === nombre);
+}
+
+function totalCarrito() {
+    return carrito.reduce((total, item) => {
+        const producto = productoDelCarrito(item.nombre);
+        return total + (producto ? precioOferta(producto) * item.cantidad : 0);
+    }, 0);
+}
+
+function cantidadCarrito() {
+    return carrito.reduce((total, item) => total + item.cantidad, 0);
+}
+
+function agregarAlCarrito(nombre) {
+    const existente = carrito.find(item => item.nombre === nombre);
+
+    if (existente) {
+        existente.cantidad += 1;
+    } else {
+        carrito.push({ nombre, cantidad: 1 });
+    }
+
+    guardarCarrito();
+    actualizarCarrito();
+    abrirCarrito();
+}
+
+function cambiarCantidadCarrito(nombre, cambio) {
+    const item = carrito.find(producto => producto.nombre === nombre);
+    if (!item) return;
+
+    item.cantidad += cambio;
+
+    if (item.cantidad <= 0) {
+        carrito = carrito.filter(producto => producto.nombre !== nombre);
+    }
+
+    guardarCarrito();
+    actualizarCarrito();
+}
+
+function quitarDelCarrito(nombre) {
+    carrito = carrito.filter(item => item.nombre !== nombre);
+    guardarCarrito();
+    actualizarCarrito();
+}
+
+function vaciarCarrito() {
+    carrito = [];
+    guardarCarrito();
+    actualizarCarrito();
+}
+
+// ELEMENTOS DEL CARRITO
+
+const carritoPanel = document.getElementById("carritoPanel");
+const carritoFondo = document.getElementById("carritoFondo");
+const carritoItems = document.getElementById("carritoItems");
+const carritoTotal = document.getElementById("carritoTotal");
+const carritoCuotas = document.getElementById("carritoCuotas");
+const contadorCarrito = document.getElementById("contadorCarrito");
+const abrirCarritoBoton = document.getElementById("abrirCarrito");
+const carritoFlotante = document.getElementById("carritoFlotante");
+const cerrarCarritoBoton = document.getElementById("cerrarCarrito");
+const vaciarCarritoBoton = document.getElementById("vaciarCarrito");
+const finalizarCarritoBoton = document.getElementById("finalizarCarrito");
+
+// ABRIR Y CERRAR
+
+function abrirCarrito() {
+    if (!carritoPanel) return;
+
+    carritoPanel.classList.add("abierto");
+    carritoPanel.setAttribute("aria-hidden", "false");
+
+    if (carritoFondo) carritoFondo.classList.add("visible");
+
+    document.body.classList.add("carrito-abierto");
+}
+
+function cerrarCarrito() {
+    if (!carritoPanel) return;
+
+    carritoPanel.classList.remove("abierto");
+    carritoPanel.setAttribute("aria-hidden", "true");
+
+    if (carritoFondo) carritoFondo.classList.remove("visible");
+
+    document.body.classList.remove("carrito-abierto");
+}
+
+// ACTUALIZAR CARRITO
+
+function actualizarCarrito() {
+    if (contadorCarrito) {
+        contadorCarrito.textContent = String(cantidadCarrito());
+    }
+
+    if (carritoItems) {
+        carritoItems.innerHTML = "";
+
+        if (carrito.length === 0) {
+            const vacio = document.createElement("p");
+            vacio.className = "carrito-vacio";
+            vacio.textContent = "Todavía no agregaste relojes al carrito.";
+            carritoItems.append(vacio);
+        } else {
+            carrito.forEach(item => {
+                const producto = productoDelCarrito(item.nombre);
+                if (!producto) return;
+
+                const fila = document.createElement("article");
+                fila.className = "carrito-item";
+
+                const datos = document.createElement("div");
+                datos.className = "carrito-item-datos";
+
+                const nombre = document.createElement("strong");
+                nombre.textContent = producto.nombre;
+
+                const precioLinea = document.createElement("span");
+                precioLinea.textContent = `${precio(precioOferta(producto))} c/u`;
+
+                datos.append(nombre, precioLinea);
+
+                const controles = document.createElement("div");
+                controles.className = "carrito-controles";
+
+                const menos = document.createElement("button");
+                menos.type = "button";
+                menos.textContent = "−";
+                menos.setAttribute("aria-label", `Quitar una unidad de ${producto.nombre}`);
+                menos.addEventListener("click", () => cambiarCantidadCarrito(producto.nombre, -1));
+
+                const cantidad = document.createElement("span");
+                cantidad.textContent = String(item.cantidad);
+
+                const mas = document.createElement("button");
+                mas.type = "button";
+                mas.textContent = "+";
+                mas.setAttribute("aria-label", `Agregar una unidad de ${producto.nombre}`);
+                mas.addEventListener("click", () => cambiarCantidadCarrito(producto.nombre, 1));
+
+                controles.append(menos, cantidad, mas);
+
+                const subtotal = document.createElement("strong");
+                subtotal.className = "carrito-subtotal";
+                subtotal.textContent = precio(precioOferta(producto) * item.cantidad);
+
+                const quitar = document.createElement("button");
+                quitar.type = "button";
+                quitar.className = "carrito-quitar";
+                quitar.textContent = "Quitar";
+                quitar.addEventListener("click", () => quitarDelCarrito(producto.nombre));
+
+                fila.append(datos, controles, subtotal, quitar);
+                carritoItems.append(fila);
+            });
+        }
+    }
+
+    const total = totalCarrito();
+    const numeroCuotas = total <= 50000 ? 2 : 3;
+    const valorCuota = total / numeroCuotas;
+
+    if (carritoTotal) {
+        carritoTotal.textContent = precio(total);
+    }
+
+    if (carritoCuotas) {
+        carritoCuotas.textContent = total > 0
+            ? `${numeroCuotas} cuotas de ${precio(valorCuota)}${total <= 50000 ? " (hasta $50.000)" : " (más de $50.000)"}`
+            : "Agregá productos para calcular las cuotas.";
+    }
+
+    if (finalizarCarritoBoton) {
+        finalizarCarritoBoton.disabled = carrito.length === 0;
+    }
+
+    if (vaciarCarritoBoton) {
+        vaciarCarritoBoton.disabled = carrito.length === 0;
+    }
+}
+
+// FINALIZAR PEDIDO POR WHATSAPP
+
+function finalizarCompraCarrito() {
+    if (carrito.length === 0) return;
+
+    const lineas = carrito.map(item => {
+        const producto = productoDelCarrito(item.nombre);
+        if (!producto) return null;
+
+        return `• ${producto.nombre} x${item.cantidad} — ${precio(precioOferta(producto) * item.cantidad)}`;
+    }).filter(Boolean);
+
+    const total = totalCarrito();
+    const numeroCuotas = total <= 50000 ? 2 : 3;
+    const valorCuota = total / numeroCuotas;
+
+    const mensaje = [
+        "Hola SCENZI, quiero consultar por este pedido:",
+        "",
+        ...lineas,
+        "",
+        `TOTAL: ${precio(total)}`,
+        `${numeroCuotas} cuotas de ${precio(valorCuota)}`,
+        "¿Me confirman disponibilidad y cómo coordinar la entrega?"
+    ].join("\n");
+
+    window.open(
+        `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(mensaje)}`,
+        "_blank",
+        "noopener,noreferrer"
+    );
+}
+
+// EVENTOS DEL CARRITO
+
+if (abrirCarritoBoton) abrirCarritoBoton.addEventListener("click", abrirCarrito);
+if (carritoFlotante) carritoFlotante.addEventListener("click", abrirCarrito);
+if (cerrarCarritoBoton) cerrarCarritoBoton.addEventListener("click", cerrarCarrito);
+if (carritoFondo) carritoFondo.addEventListener("click", cerrarCarrito);
+if (vaciarCarritoBoton) vaciarCarritoBoton.addEventListener("click", vaciarCarrito);
+if (finalizarCarritoBoton) finalizarCarritoBoton.addEventListener("click", finalizarCompraCarrito);
+
+document.addEventListener("keydown", event => {
+    if (event.key === "Escape") cerrarCarrito();
+});
+
+actualizarCarrito();
 
 // =====================================
 // INICIAR
